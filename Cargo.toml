@@ -1,0 +1,7 @@
+[package]
+name = "basinterp"
+version = "0.1.0"
+authors = ["kamitani-tatsuo <kgh03017@nifty.com>"]
+edition = "2021"
+
+[dependencies]
